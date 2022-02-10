@@ -10,7 +10,7 @@ During MBD(Model Based Design), we create a blank model and need to configurate 
 
 # [regenerate_code](https://github.com/LLiang-Li/MATLAB_SHORTKEY/blob/main/regenerate_code.m)
 Sometimes, when we modify TLC but don't change simulink any blocks, the code generation will regenerate c code. If we want to solve it, wo should delete slprj, build folder and mode_name.slxp, or the code will show last result. The script will delete file and folders. Generally, the result of script is show as fellow:
-`***************************************************************************************************
+***************************************************************************************************
 *                                                                                                 *
 *                                     Code Generate                                               *
 *                                                                                                 *
@@ -58,4 +58,4 @@ untitled  Code generated  Code generation information file does not exist.
 Build duration: 0h 0m 3.067s
 ***************************************************************************************************
 Completed!
-***************************************************************************************************`
+***************************************************************************************************
