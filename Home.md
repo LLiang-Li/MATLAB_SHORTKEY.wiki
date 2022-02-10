@@ -7,3 +7,5 @@ Now, There are some shortcuts who are:
 # [new_model](https://github.com/LLiang-Li/MATLAB_SHORTKEY/blob/main/new_model.m)
 During MBD(Model Based Design), we create a blank model and need to configurate it to proper model setting. The configuration will waste litte, and let's dislike. The shortcut script will help us solve it. The script will create a simulink model with fixed-step solver, ert.tlc, code report and not data record. Generally, the script will create a blank model as fellow:
 ![new_model](https://github.com/LLiang-Li/MATLAB_SHORTKEY/blob/main/Image/new_model.png)
+
+# [regenerate_code](https://github.com/LLiang-Li/MATLAB_SHORTKEY/blob/main/regenerate_code.m)
