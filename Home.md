@@ -4,3 +4,5 @@ Sometimes, we will do repeatedly something, and could do by codes. To improve ef
 Now, There are two shortcuts who are:
 [new_model](https://github.com/LLiang-Li/MATLAB_SHORTKEY/blob/main/new_model.m)
 
+# [new_model](https://github.com/LLiang-Li/MATLAB_SHORTKEY/blob/main/new_model.m)
+
